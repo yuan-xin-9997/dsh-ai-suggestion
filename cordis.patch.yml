@@ -1,0 +1,20 @@
+# Host half of the AI suggestion bundle. The browser half is loaded from this
+# package through `dsh.client`; this row serves the two things a browser cannot
+# do, reading the current Session log and asking the Harness `llm` service for
+# one short prediction on that conversation's own model route.
+#
+# Leave `provider` and `model` out to inherit the route recorded by the current
+# conversation. Name both together only when predictions should use a separate
+# (for example cheaper) model. A matching patch override replaces this whole
+# `config` map, so copy every field you still want.
+- insert:
+    - id: ai-suggestion
+      name: 'dsh-ai-suggestion'
+      config:
+        enabled: true
+        maxMessages: 8
+        maxChars: 3600
+        maxSuggestionChars: 72
+        maxOutputTokens: 512
+        timeoutMs: 15000
+        debug: false

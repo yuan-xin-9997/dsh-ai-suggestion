@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "AI next-message suggestions",
+    "description": "Shows a context-aware prediction of your next message as gray ghost text when the composer is empty and the agent has finished. Tab turns it into an editable draft, Escape dismisses it, and typing anything hides it. Predictions use the current conversation and the Session's own model route, and never send a message. One short auxiliary request per new context, cached in memory, with configurable length, timeout, and an optional separate model route.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "dsh-ai-suggestion",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Context-aware next-message predictions in the DeepSeek Harness composer: gray ghost text, Tab to accept, Escape to dismiss.",
+  "license": "MIT",
+  "author": "Yuan Xin (https://github.com/yuan-xin-9997)",
+  "homepage": "https://github.com/yuan-xin-9997/dsh-ai-suggestion#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuan-xin-9997/dsh-ai-suggestion.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yuan-xin-9997/dsh-ai-suggestion/issues"
+  },
+  "icon": "./icon.svg",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "plugin",
+    "composer",
+    "autocomplete",
+    "prediction",
+    "suggestion",
+    "ghost-text"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-session"
+      ]
+    }
+  }
+}
