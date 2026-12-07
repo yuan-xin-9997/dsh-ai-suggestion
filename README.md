@@ -4,7 +4,7 @@
 
 A plugin for [DeepSeek Harness](https://github.com/deepseek-ai) (DSH). When a turn has finished and the composer is empty, it asks the model that already serves the conversation for one short next-message prediction and draws it where you are about to type. Accepting it only fills the draft; you still edit and send it yourself.
 
-[中文说明](README.zh.md)
+[中文说明](README.zh.md) · **中文发布：** [按一下 Tab 就能接着聊：DSH 下一句建议插件](https://www.yuan-xin.top/archives/tab-dsh-20261207-3ca6d2)
 
 ---
 

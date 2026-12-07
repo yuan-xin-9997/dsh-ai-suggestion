@@ -4,7 +4,7 @@
 
 这是一个 [DeepSeek Harness](https://github.com/deepseek-ai)（DSH）插件。一轮回复结束、输入框空着的时候，它让当前会话正在用的模型预测一句你接下来可能输入的话，并画在你准备打字的位置。接受预测只是把空草稿填上，发不发、改成什么，仍然由你决定。
 
-[English](README.md)
+[English](README.md) · **写这篇插件的经过：** [按一下 Tab 就能接着聊：DSH 下一句建议插件](https://www.yuan-xin.top/archives/tab-dsh-20261207-3ca6d2)
 
 ---
 
