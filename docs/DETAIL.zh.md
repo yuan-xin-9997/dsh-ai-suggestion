@@ -59,7 +59,7 @@
 
 ## 兼容性与边界
 
-- 在 DeepSeek Harness 0.2.2-rc.5 的桌面和 Web profile 上验证。Host 需要 `connection`、`sessionQuery`、`llm`；浏览器半边需要 `slots` 和 `locale`。
+- 在 DeepSeek Harness 0.4.0-rc.1 的 Web profile（macOS）上验证。当前支持 DSH 0.4.x（`package.json` 的 `engines.dsh` 声明为 `^0.4.0-rc.1`）。Host 需要 `connection`、`sessionQuery`、`llm`；浏览器半边需要 `slots` 和 `locale`。
 - 浮层按标准输入框卡片定位。随版本提供的输入框不会在正文上方渲染 `accessory`；自定义输入框如果这么做，正文会下移，幽灵文字的位置也会偏。
 - Tab 和键帽都只调用 `inputActions.setDraft()`，都不会调用 `submit()`。一次只给一条、只占一行。它是辅助，不是保证；接受并发送之前，内容仍由你自己负责。
 - 预测隐藏或焦点不在可编辑输入框时，Tab 不拦截，其他地方保持原有的键盘行为。

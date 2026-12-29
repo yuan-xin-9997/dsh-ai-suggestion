@@ -4,6 +4,9 @@
   "type": "module",
   "description": "Context-aware next-message predictions in the DeepSeek Harness composer: gray ghost text, Tab to accept, Escape to dismiss.",
   "license": "MIT",
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
   "author": "Yuan Xin (https://github.com/yuan-xin-9997)",
   "homepage": "https://github.com/yuan-xin-9997/dsh-ai-suggestion#readme",
   "repository": {

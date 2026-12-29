@@ -59,7 +59,7 @@ The row lives in the profile's `cordis.patch.yml`. A matching override replaces 
 
 ## Compatibility and limits
 
-- Tested with DeepSeek Harness 0.2.2-rc.5 on desktop and web profiles. The Host needs `connection`, `sessionQuery`, and `llm`; the browser half needs `slots` and `locale`.
+- Tested with DeepSeek Harness 0.4.0-rc.1 on a web profile (macOS). Supports DSH 0.4.x (declared through `engines.dsh` as `^0.4.0-rc.1` in `package.json`). The Host needs `connection`, `sessionQuery`, and `llm`; the browser half needs `slots` and `locale`.
 - The overlay is positioned for the standard composer card. The shipped composers do not render an `accessory` above the editor; a custom one that does can shift the draft and therefore the ghost text.
 - Tab and the keycap both call `inputActions.setDraft()`; neither calls `submit()`. One prediction at a time, one line. It is a convenience, not a guarantee; the user remains responsible for what they accept and send.
 - Tab is ignored while the prediction is hidden or focus is outside the editable composer, so it keeps its normal keyboard behavior elsewhere.

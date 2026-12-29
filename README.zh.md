@@ -8,7 +8,7 @@
 
 ---
 
-**许可证：** MIT · **版本：** 1.0.0 · **验证环境：** DSH 0.2.2-rc.5（macOS 桌面端） · **平台：** macOS、Windows、Linux
+**许可证：** MIT · **版本：** 1.0.0 · **验证环境：** DSH 0.4.0-rc.1（macOS，Web profile） · **平台：** macOS、Windows、Linux
 
 ![输入框为空时，灰色幽灵文字预测下一句](docs/preview.png)
 
@@ -63,7 +63,7 @@ DSH 已经有做这件事需要的三个东西：真实的 Session 日志、能�
 
 ## 安装
 
-要求：DSH 0.2.2-rc.5 或兼容的 0.2.x 版本，随版本提供 `connection`、`sessionQuery`、`llm` 三个服务。不需要单独装 Node.js，插件跑在 Harness 里面。
+要求：DSH 0.4.0-rc.1 或之后的 0.4.x 版本，随版本提供 `connection`、`sessionQuery`、`llm` 三个服务。不需要单独装 Node.js，插件跑在 Harness 里面。
 
 1. 克隆仓库：
 
@@ -157,7 +157,7 @@ dsh plugin --profile <profile> add link:/absolute/path/to/dsh-ai-suggestion
 
 ## 兼容性与边界
 
-- **在 DSH 0.2.2-rc.5 的 macOS 桌面端验证。** Host 需要 `connection`、`sessionQuery`、`llm`；浏览器半边需要 `slots` 和 `locale`。这些都在标准 Web 和桌面 profile 里。
+- **在 DSH 0.4.0-rc.1 的 macOS Web profile 验证。** 当前支持 DSH 0.4.x（`package.json` 的 `engines.dsh` 声明为 `^0.4.0-rc.1`）。Host 需要 `connection`、`sessionQuery`、`llm`；浏览器半边需要 `slots` 和 `locale`。这些都在标准 Web 和桌面 profile 里。
 - **只按标准输入框定位。** 浮层画在标准输入框正文的起始位置。随版本提供的输入框不会在正文上方渲染 `accessory`；自定义输入框如果这么做，正文会下移，幽灵文字也需要同样的偏移。
 - **一次一条，只占一行。** 下一步有时是一整段话或一个文件，这个插件不会去预测那种内容。
 - **不会自动发送。** `Tab` 只调用 `inputActions.setDraft()`，不会调用 `submit()`。

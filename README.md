@@ -8,7 +8,7 @@ A plugin for [DeepSeek Harness](https://github.com/deepseek-ai) (DSH). When a tu
 
 ---
 
-**License:** MIT · **Version:** 1.0.0 · **Tested with:** DSH 0.2.2-rc.5 (Desktop, macOS) · **Platforms:** macOS, Windows, Linux
+**License:** MIT · **Version:** 1.0.0 · **Tested with:** DSH 0.4.0-rc.1 (macOS, Web profile) · **Platforms:** macOS, Windows, Linux
 
 ![Gray ghost text predicts the next message in an empty composer](docs/preview.png)
 
@@ -63,7 +63,7 @@ A prediction is allowed to be empty. The model is instructed to return nothing w
 
 ## Install
 
-Requirements: DSH 0.2.2-rc.5 or a compatible 0.2.x build with the shipped `connection`, `sessionQuery`, and `llm` services. No separate Node.js installation is needed; the plugin runs inside the Harness.
+Requirements: DSH 0.4.0-rc.1 or a later 0.4.x build with the shipped `connection`, `sessionQuery`, and `llm` services. No separate Node.js installation is needed; the plugin runs inside the Harness.
 
 1. Clone this repository:
 
@@ -157,7 +157,7 @@ The prediction is a convenience, not a fact. You are still responsible for what 
 
 ## Compatibility and limits
 
-- **Tested with DSH 0.2.2-rc.5** on macOS Desktop. The Host half needs `connection`, `sessionQuery`, and `llm`; the browser half needs `slots` and `locale`. Both are in the standard web and desktop profiles.
+- **Tested with DSH 0.4.0-rc.1** on macOS (Web profile). Supports DSH 0.4.x (declared through `engines.dsh` as `^0.4.0-rc.1` in `package.json`). The Host half needs `connection`, `sessionQuery`, and `llm`; the browser half needs `slots` and `locale`. Both are in the standard web and desktop profiles.
 - **Standard composer only.** The overlay is positioned at the standard composer's text origin. The shipped composers do not render an `accessory` above the editor; a custom one that does would shift the draft, and the ghost text would need the same offset.
 - **One prediction, one line.** The next step is sometimes a paragraph or a file, and the plugin will not try to predict that.
 - **No auto-send.** `Tab` calls `inputActions.setDraft()`; it never calls `submit()`.
